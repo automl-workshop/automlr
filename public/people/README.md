@@ -13,7 +13,6 @@ ideally ~400×400px, face centered. Keep files reasonably small (<150 KB).
 Invited speakers
 - `mengdi-wang.jpg`
 - `sherry-yang.jpg`
-- `nik-dawson.jpg`
 - `marian-andrei-rizoiu.png`
 
 Organizing committee
