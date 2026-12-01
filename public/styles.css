@@ -967,8 +967,20 @@ blockquote p:last-child { margin-bottom: 0; }
   color: var(--accent);
 }
 .schedule { border-top: 1px solid var(--line-strong); }
-.program-outline { margin: 20px 0 0; padding-left: 24px; }
-.program-outline li { padding: 8px 0; border-bottom: 1px solid var(--line); }
+.workshop-program { margin-top: 0; scroll-margin-top: 100px; }
+.program-list { list-style: none; margin: 20px 0; padding: 0; border-top: 1px solid var(--line-strong); }
+.program-session { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 20px; padding: 18px 0; border-bottom: 1px solid var(--line); }
+.program-start, .program-slot { font-family: var(--mono); font-size: var(--type-small); color: var(--accent-deep); }
+.program-content h4 { margin: 0; font-size: var(--type-body); font-weight: 500; }
+.program-content .program-speakers { margin: 4px 0 0; color: var(--muted); font-size: var(--type-small); }
+.program-talks { margin-top: 10px; }
+.program-talks summary { cursor: pointer; color: var(--accent-deep); font-size: var(--type-small); }
+.program-talks ol { list-style: none; margin: 12px 0 0; padding: 0; }
+.program-talks li { display: grid; gap: 4px; padding: 10px 0; border-top: 1px solid var(--line); font-size: var(--type-small); }
+.program-talks a, .workshop-program > .small-note a { text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 600px) {
+  .program-session { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+}
 .schedule .time { min-width: 92px; }
 
 .small-note {
@@ -1181,6 +1193,20 @@ blockquote p:last-child { margin-bottom: 0; }
   letter-spacing: 0.02em;
   line-height: 1.4;
   color: var(--faint);
+}
+.panelist-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 28px 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.panelist-grid .avatar { width: 120px; height: 120px; }
+.panelist-grid .person-aff { color: var(--muted); margin-top: 4px; }
+.avatar[data-photo="/people/devvrit-khatri.png"] { background-position: center 20%; }
+@media (max-width: 600px) {
+  .panelist-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 /* =========================================================================
@@ -1517,8 +1543,8 @@ blockquote p:last-child { margin-bottom: 0; }
 @media (max-width: 400px) {
   :root { --type-display: 46px; }
   .nav-links { gap: 12px; }
-  .nav-index[href="#about"],
-  .nav-index[href="#format"] { display: none; }
+  .nav-index[href$="#about"],
+  .nav-index[href$="#panelists"] { display: none; }
 }
 
 /* =========================================================================

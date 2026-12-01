@@ -15,6 +15,10 @@ Invited speakers
 - `sherry-yang.jpg`
 - `marian-andrei-rizoiu.png`
 
+Panelists (Sherry Yang and Marian-Andrei Rizoiu reuse their keynote photos)
+- `devvrit-khatri.png`
+- `sewon-min.jpg`
+
 Organizing committee
 - `arjun-prakash.jpg`
 - `aditya-iyer.jpg`

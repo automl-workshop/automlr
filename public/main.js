@@ -52,12 +52,11 @@ function setupNavTracking() {
   });
   if (!("IntersectionObserver" in window) || links.size === 0) return;
 
-  // Sections we observe; practical folds into Format.
-  const observed = ["about", "call", "format", "practical", "people", "submit", "contact"];
+  // Track the sections in their page order, including the event program.
+  const observed = ["practical", "people", "panelists", "about", "format", "team", "contact"];
 
   const nearestLink = (id) => {
     if (links.has(id)) return links.get(id);
-    if (id === "practical") return links.get("format");
     return null;
   };
 

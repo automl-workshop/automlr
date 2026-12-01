@@ -38,10 +38,10 @@
       <nav class="site-nav shell" aria-label="Primary navigation">
         <a class="wordmark" href="#top" aria-label="Home — Workshop for Autonomous Machine Learning Research"><span class="mark" aria-hidden="true">A/ML</span><span>Workshop for Autonomous Machine Learning Research</span></a>
         <div class="nav-links">
+          <a class="nav-index" href="#practical">Schedule</a>
+          <a class="nav-index" href="#people">Keynotes</a>
+          <a class="nav-index" href="#panelists">Panelists</a>
           <a class="nav-index" href="#about">About</a>
-          <a class="nav-index" href="#call">Call</a>
-          <a class="nav-index" href="#format">Format</a>
-          <a class="nav-index" href="#people">People</a>
           <a class="button-link nav-index" href="/papers/">Papers</a>
         </div>
       </nav>
@@ -55,7 +55,8 @@
         <p class="hero-summary" data-reveal>A discussant-led workshop where autonomous ML research is evaluated through independent review and public dialogue.</p>
         <div class="hero-actions" data-reveal>
           <a class="arrow-link" href="/papers/">Explore the accepted papers <span aria-hidden="true">&#8600;</span></a>
-          <a class="arrow-link" href="#submit">Submission information <span aria-hidden="true">&#8600;</span></a>
+          <a class="arrow-link" href="#program">View the schedule <span aria-hidden="true">&#8600;</span></a>
+          <a class="arrow-link" href="https://neurips.cc/virtual/2026/loc/sydney/workshop/137509" target="_blank" rel="noopener">Official NeurIPS page <span aria-hidden="true">&#8599;</span></a>
         </div>
         <canvas id="research-paper" class="hero-research" aria-hidden="true"></canvas>
       </section>
@@ -69,169 +70,131 @@
         </dl>
       </div>
 
-      <section class="page-section" id="about">
+      <section class="page-section" id="practical">
         <div class="article-layout shell">
           <p class="section-index"><span>01</span></p>
           <div class="article-body" data-scroll>
-            <h2>Do conferences exist for science, or for scientists?</h2>
-            <div class="prose">
-              <p>The research process comprises the formulation of a hypothesis, the design of an experiment, and the judgment of a result. The implicit assumption that this process is a fundamentally human act is suddenly being challenged by autonomous research.</p>
-              <p>Given the development of agent harnesses that can pursue long-horizon tasks, we believe it is time for the community to formally recognize and plan for the inevitability of impactful autonomous research.</p>
-              <p>Our goal is to make autonomous research meaningful in a way that strengthens the ML community without undermining the role of human researchers. The workshop brings this structural change into the open and anchors autonomous research in human judgment and participation. Each accepted paper is presented in person by an author. A qualified non-author serves as its discussant, responding to the work and helping lead discussion with the audience. This format grounds autonomous research in the human work of communicating, scrutinizing, and building shared scientific understanding.</p>
-            </div>
-            <blockquote>
-              <p>Just as Pandora&rsquo;s Box cannot be closed, the effect of frontier models on researchers now and in the future cannot be undone.</p>
-              <p>However, just as Hope was discovered at the bottom of the box, we believe the normalization of autonomous research will foster an environment where scientists can engage in open, constructive dialogue about AI-generated science.</p>
-            </blockquote>
-          </div>
-        </div>
-      </section>
-
-      <section class="page-section" id="call">
-        <div class="article-layout shell">
-          <p class="section-index"><span>02</span></p>
-          <div class="article-body" data-scroll>
-            <h2>Paper format and submission</h2>
-            <div class="eligibility">
-              <h3>Eligibility</h3>
-              <p>We invite machine learning research in which an autonomous agent either conducted the research end-to-end or made a decisive contribution to the paper&rsquo;s primary result. The paper must state the qualifying result in its abstract. Without the agent&rsquo;s contribution, the qualifying result could not have been established, or the paper&rsquo;s main conclusions would be materially different.</p>
-              <p>Every submission must include both a qualifying ML research result and a detailed account of the autonomous system that produced it. Neither component is sufficient on its own. Autonomous research in other scientific domains is outside the workshop&rsquo;s scope.</p>
-            </div>
-
-            <div class="paper-intro">
-              <h3>Required paper structure</h3>
-              <p>Your paper must have three clearly labelled parts. Parts 1 and 2 each have a four-page maximum; Part 3 has a one-page maximum. Prepare your submission using the <a href="https://www.overleaf.com/read/bbxvpfghmbvb#365857" target="_blank" rel="noopener">Overleaf template</a>.</p>
-            </div>
-            <ol class="paper-parts">
-              <li>
-                <span>Part 1 · 4 pages</span>
-                <h3>Auto research result</h3>
-                <p>Present the machine learning research itself: the hypothesis, method, evidence, and primary result generated or developed by the agent.</p>
-              </li>
-              <li>
-                <span>Part 2 · 4 pages</span>
-                <h3>System design</h3>
-                <p>Describe the agent, harness, tools, research loop, etc. Provide commentary on the significance of the main result.</p>
-              </li>
-              <li>
-                <span>Part 3 · 1 page</span>
-                <h3>Reflections</h3>
-                <p>Given autonomous research is a brand, we invite broader reflections on how the field should adapt. We believe <i>this</i> workshop is only a start and hope to facilitate discussion based on these reflections in the Town Hall.</p>
-              </li>
-            </ol>
-
-            <div class="disclosure">
-              <p class="eyebrow">Disclosure policy</p>
-              <p><strong>Authorship remains exclusively human.</strong> Authors curate the work, verify its claims, disclose agent involvement, and remain responsible for the final submission.</p>
-              <p>Because this workshop&rsquo;s premise is that an autonomous agent may drive research, <strong>we expect much of Part 1 to be generated and written by the agent</strong> (including writing, figures, etc.). However, in keeping with wider <a href="https://neurips.cc/Conferences/2026/MainTrackHandbook#:~:text=Author%20Use%20of%20Agents%20and%20Large%20Language%20Models%20%28LLMs%29">NeurIPS policy</a>, authors are ultimately responsible for the entire content of the paper, including all text, figures, and references.</p>
-              <p>To ensure that authors remain in compliance with <a href="https://neurips.cc/Conferences/2026/MainTrackHandbook#:~:text=Author%20Use%20of%20Agents%20and%20Large%20Language%20Models%20%28LLMs%29">NeurIPS policy</a>, Part 2 of the submission will be an extended meta-analysis and discussion of the role and design of the agent in the research process. <strong>We expect Part 2 to be human-written</strong>; this will include details on the agent, prompts, harness, tools, research loop, human interventions, and verification.</p>
-              <p>Authors are responsible for ensuring that all content is correct and original and for verifying tool outputs&mdash;including guarding against hallucinated results, figures, or citations. Scientific integrity rests with the human authors.</p>
-              <p class="disclosure-note">Final, exact disclosure instructions will ship with the submission portal; the above is provisional and consistent with the <a href="https://neurips.cc/Conferences/2026/MainTrackHandbook#:~:text=Author%20Use%20of%20Agents%20and%20Large%20Language%20Models%20%28LLMs%29">NeurIPS policy on the use of agents and large language models</a>.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="page-section" id="format">
-        <div class="article-layout shell">
-          <p class="section-index"><span>03</span></p>
-          <div class="article-body" data-scroll>
-            <h2>Discussant format</h2>
-            <p class="lead">A discussant is a non-author who prepares an independent reading of an accepted paper, responds to the author&rsquo;s summary, and helps lead the ensuing discussion with the audience. <em>The model is common in the social sciences, but remains unfamiliar in machine learning.</em></p>
-            <div class="prose">
-              <p>Traditionally, accepted conference papers are presented by their authors, while reviewers disappear into the background. For autonomous research, we propose that the allocation of attention be reversed. If autonomous systems can produce candidate papers at scale, the scarce human contribution becomes the ability to evaluate AI-generated claims.</p>
-              <p>The discussant is not a co-author and does not replace the author. They bring an independent, informed perspective to the work: why its primary result deserves attention, which evidence is most persuasive, what limitations remain, and what the community should discuss next.</p>
-            </div>
-
-            <figure class="format-study">
-              <div class="format-study-frame">
-                <canvas id="discussant-study" role="img" aria-label="A human author puts a paper forward to three anonymous reviewers. One accepting reviewer becomes the discussant and illuminates the work. The paper remains central while dialogue streams connect the author, discussant, and audience."></canvas>
-              </div>
-              <figcaption class="format-study-caption">
-                <span>From blind review to public dialogue</span>
-                <span class="format-study-controls">
-                  <button type="button" data-action="toggle" aria-pressed="false">Pause</button>
-                  <button type="button" data-action="replay">Replay</button>
-                </span>
-              </figcaption>
-            </figure>
-
-            <ol class="stages" aria-label="The four stages of the discussant process">
-              <li><span>01 · Review</span><h3>Blind decision-making</h3><p>Submissions remain blind and reviewers anonymous. Reviewers assess the work independently under the NeurIPS conflict-of-interest policy.</p></li>
-              <li><span>02 · Selection</span><h3>An attending discussant</h3><p>We first invite an accepting reviewer who plans to attend in person. If none is available, the organizers appoint a qualified discussant from the workshop&rsquo;s in-person attendees.</p></li>
-              <li><span>03 · Preparation</span><h3>An independent reading</h3><p>The discussant prepares an account of the contribution, strongest evidence, unresolved limitations, and questions for the author.</p></li>
-              <li><span>04 · Workshop</span><h3>Summary, response, dialogue</h3><p>An attending author briefly presents the work. The discussant responds, opening a dialogue with the author and audience.</p></li>
-            </ol>
-
-            <details class="expander">
-              <summary>Full review and attribution policy</summary>
-              <div class="details-copy">
-                <p>Each submission must designate <strong>min(3, number of authors)</strong> authors who agree to review other workshop submissions. Program chairs will ensure that every submission receives at least three independent reviews, supplementing the reviewer pool when necessary.</p>
-                <p>Blind decision-making remains separate from open post-acceptance discussion. After acceptance, accepted papers will be published with their reviews and reviewers. We will first invite an accepting reviewer who expects to attend in person to serve as discussant. If none is available, the organizers will appoint a qualified discussant from the workshop&rsquo;s in-person attendees. The discussant will be identified and credited for their contribution to the session.</p>
-              </div>
-            </details>
-          </div>
-        </div>
-      </section>
-
-      <section class="page-section" id="practical">
-        <div class="article-layout shell">
-          <p class="section-index"><span>04</span></p>
-          <div class="article-body" data-scroll>
-            <h2>Dates and program</h2>
-            <div class="practical-grid">
-              <div>
-                <h3>Important dates</h3>
-                <div class="date-list">
-                  <p><time datetime="2026-07-15">July 15</time><span>Call for papers</span></p>
-                  <p class="deadline-extended">
-                    <span class="deadline-dates"><del><time datetime="2026-08-22">August 22</time></del><time datetime="2026-08-29">August 29</time></span>
-                    <span class="deadline-label">Abstract deadline <small>Extended</small></span>
-                  </p>
-                  <p class="deadline-extended">
-                    <span class="deadline-dates"><del><time datetime="2026-08-29">August 29</time></del><time datetime="2026-09-05">September 5</time></span>
-                    <span class="deadline-label">Final submission <small>Extended</small></span>
-                  </p>
-                  <p><time datetime="2026-09-29">September 29</time><span>Decisions</span></p>
-                  <p><time datetime="2026-10-06">October 6</time><span>Discussant notification</span></p>
-                  <p><time datetime="2026-11-13">November 13</time><span>Camera-ready</span></p>
-                </div>
-                <p class="small-note">Exact time zones will be posted with the submission instructions.</p>
-              </div>
-              <div>
-                <h3>Venue and time</h3>
-                <p>Invited perspectives, author&ndash;discussant sessions, posters, and a closing town hall&mdash;designed to make human evaluation visible.</p>
-                <p class="workshop-date"><time datetime="2026-12-11">December 11, 2026</time></p>
-                <p><time datetime="2026-12-11T08:00:00+11:00">8:00 a.m.</time> &ndash; <time datetime="2026-12-11T17:00:00+11:00">5:00 p.m.</time> AEDT</p>
-                <p><strong>Room:</strong> MR C3.6<br><strong>Location:</strong> International Convention Centre Sydney</p>
-              </div>
-            </div>
-
-            <details class="expander">
-              <summary>View the proposed program</summary>
-              <p class="small-note">Individual session times will be confirmed. The workshop runs from 8:00 a.m. to 5:00 p.m. AEDT.</p>
-              <ol class="program-outline">
-                <li>Opening: What counts as autonomous research?</li>
-                <li>Invited talk · Sherry Yang</li>
-                <li>Invited talk · Mengdi Wang</li>
-                <li>Break</li>
-                <li>Invited talk · Marian-Andrei Rizoiu</li>
-                <li>Spotlight author&ndash;discussant sessions</li>
-                <li>Lunch and informal discussion</li>
-                <li>Spotlight author&ndash;discussant sessions</li>
-                <li>Poster session</li>
-                <li>Town hall</li>
+            <h2>Schedule</h2>
+            <div class="workshop-program" id="program">
+              <p class="small-note">December 11, 2026 · 8:00 a.m.&ndash;5:00 p.m. · Sydney time (AEDT, UTC+11)<br>International Convention Centre Sydney · MR C3.6</p>
+              <ol class="program-list">
+                <li class="program-session">
+                  <span class="program-start"><time datetime="2026-12-11T08:00:00+11:00">8:00 a.m.</time></span>
+                  <div class="program-content">
+                    <h4>Opening Remarks</h4>
+                    <p class="program-speakers">Arjun Prakash</p>
+                  </div>
+                </li>
+                <li class="program-session">
+                  <span class="program-start"><time datetime="2026-12-11T08:15:00+11:00">8:15 a.m.</time></span>
+                  <div class="program-content">
+                    <h4>Keynote 1</h4>
+                    <p class="program-speakers">Mengdi Wang</p>
+                  </div>
+                </li>
+                <li class="program-session">
+                  <span class="program-start"><time datetime="2026-12-11T09:00:00+11:00">9:00 a.m.</time></span>
+                  <div class="program-content">
+                    <h4>Coffee</h4>
+                  </div>
+                </li>
+                <li class="program-session">
+                  <span class="program-start"><time datetime="2026-12-11T09:20:00+11:00">9:20 a.m.</time></span>
+                  <div class="program-content">
+                    <h4>Orals</h4>
+                      <details class="program-talks">
+                        <summary>View oral presentations and discussant talks</summary>
+                        <ol>
+                          <li><span class="program-slot"><time datetime="2026-12-11T09:20:00+11:00">9:20 a.m.</time> &ndash; <time datetime="2026-12-11T09:30:00+11:00">9:30 a.m.</time></span><span><a href="/papers/#paper-8">Formally Verified Autoresearch for Analyzing the Expressivity of Multi-Head Attention</a></span></li>
+                          <li><span class="program-slot"><time datetime="2026-12-11T09:30:00+11:00">9:30 a.m.</time> &ndash; <time datetime="2026-12-11T09:40:00+11:00">9:40 a.m.</time></span><span>Discussant response to presentation 1</span></li>
+                          <li><span class="program-slot"><time datetime="2026-12-11T09:40:00+11:00">9:40 a.m.</time> &ndash; <time datetime="2026-12-11T09:50:00+11:00">9:50 a.m.</time></span><span><a href="/papers/#paper-12">MLE Agents: Autonomous ML Engineering in Large-scale Recommendation Systems</a></span></li>
+                          <li><span class="program-slot"><time datetime="2026-12-11T09:50:00+11:00">9:50 a.m.</time> &ndash; <time datetime="2026-12-11T10:00:00+11:00">10:00 a.m.</time></span><span>Discussant response to presentation 2</span></li>
+                          <li><span class="program-slot"><time datetime="2026-12-11T10:00:00+11:00">10:00 a.m.</time> &ndash; <time datetime="2026-12-11T10:10:00+11:00">10:10 a.m.</time></span><span><a href="/papers/#paper-19">Agora: Git as Shared Memory for Collective AutoResearch</a></span></li>
+                          <li><span class="program-slot"><time datetime="2026-12-11T10:10:00+11:00">10:10 a.m.</time> &ndash; <time datetime="2026-12-11T10:20:00+11:00">10:20 a.m.</time></span><span>Discussant response to presentation 3</span></li>
+                          <li><span class="program-slot"><time datetime="2026-12-11T10:20:00+11:00">10:20 a.m.</time> &ndash; <time datetime="2026-12-11T10:30:00+11:00">10:30 a.m.</time></span><span><a href="/papers/#paper-25">The Fundamental Theorem of Statistical Learning in Three Weeks</a></span></li>
+                          <li><span class="program-slot"><time datetime="2026-12-11T10:30:00+11:00">10:30 a.m.</time> &ndash; <time datetime="2026-12-11T10:40:00+11:00">10:40 a.m.</time></span><span>Discussant response to presentation 4</span></li>
+                          <li><span class="program-slot"><time datetime="2026-12-11T10:40:00+11:00">10:40 a.m.</time> &ndash; <time datetime="2026-12-11T10:50:00+11:00">10:50 a.m.</time></span><span>Slack time</span></li>
+                        </ol>
+                      </details>
+                  </div>
+                </li>
+                <li class="program-session">
+                  <span class="program-start"><time datetime="2026-12-11T10:50:00+11:00">10:50 a.m.</time></span>
+                  <div class="program-content">
+                    <h4>Flash Talks</h4>
+                      <details class="program-talks">
+                        <summary>View flash talks</summary>
+                        <ol>
+                          <li><span class="program-slot"><time datetime="2026-12-11T10:50:00+11:00">10:50 a.m.</time> &ndash; <time datetime="2026-12-11T10:55:00+11:00">10:55 a.m.</time></span><span><a href="/papers/#paper-13">Coding Agents as Autonomous World-Model Researchers</a></span></li>
+                          <li><span class="program-slot"><time datetime="2026-12-11T10:55:00+11:00">10:55 a.m.</time> &ndash; <time datetime="2026-12-11T11:00:00+11:00">11:00 a.m.</time></span><span><a href="/papers/#paper-17">A Label-Noise-Gated Sign Flip in Validation-Based Early Stopping</a></span></li>
+                          <li><span class="program-slot"><time datetime="2026-12-11T11:00:00+11:00">11:00 a.m.</time> &ndash; <time datetime="2026-12-11T11:05:00+11:00">11:05 a.m.</time></span><span><a href="/papers/#paper-29">AUTOEMBED: Can Coding Agents Train Text Embedding Models?</a></span></li>
+                        </ol>
+                      </details>
+                  </div>
+                </li>
+                <li class="program-session">
+                  <span class="program-start"><time datetime="2026-12-11T11:10:00+11:00">11:10 a.m.</time></span>
+                  <div class="program-content">
+                    <h4>Posters</h4>
+                  </div>
+                </li>
+                <li class="program-session">
+                  <span class="program-start"><time datetime="2026-12-11T12:00:00+11:00">12:00 p.m.</time></span>
+                  <div class="program-content">
+                    <h4>Posters and Lunch</h4>
+                  </div>
+                </li>
+                <li class="program-session">
+                  <span class="program-start"><time datetime="2026-12-11T13:00:00+11:00">1:00 p.m.</time></span>
+                  <div class="program-content">
+                    <h4>Keynote 2</h4>
+                    <p class="program-speakers">Sherry Yang</p>
+                  </div>
+                </li>
+                <li class="program-session">
+                  <span class="program-start"><time datetime="2026-12-11T13:45:00+11:00">1:45 p.m.</time></span>
+                  <div class="program-content">
+                    <h4>Keynote 3</h4>
+                    <p class="program-speakers">Marian-Andrei Rizoiu</p>
+                  </div>
+                </li>
+                <li class="program-session">
+                  <span class="program-start"><time datetime="2026-12-11T14:30:00+11:00">2:30 p.m.</time></span>
+                  <div class="program-content">
+                    <h4>Breakout</h4>
+                  </div>
+                </li>
+                <li class="program-session">
+                  <span class="program-start"><time datetime="2026-12-11T15:10:00+11:00">3:10 p.m.</time></span>
+                  <div class="program-content">
+                    <h4>Coffee</h4>
+                  </div>
+                </li>
+                <li class="program-session">
+                  <span class="program-start"><time datetime="2026-12-11T15:30:00+11:00">3:30 p.m.</time></span>
+                  <div class="program-content">
+                    <h4>Panel</h4>
+                    <p class="program-speakers">Devvrit Khatri · Sewon Min · Sherry Yang · Marian-Andrei Rizoiu</p>
+                  </div>
+                </li>
+                <li class="program-session">
+                  <span class="program-start"><time datetime="2026-12-11T16:15:00+11:00">4:15 p.m.</time></span>
+                  <div class="program-content">
+                    <h4>Town Hall and Closing Remarks</h4>
+                  </div>
+                </li>
               </ol>
-            </details>
+              <p class="small-note"><a href="https://neurips.cc/virtual/2026/loc/sydney/workshop/137509" target="_blank" rel="noopener">Official NeurIPS workshop page &nearr;</a></p>
+            </div>
           </div>
         </div>
       </section>
 
       <section class="page-section" id="people">
         <div class="article-layout shell">
-          <p class="section-index"><span>05</span></p>
+          <p class="section-index"><span>02</span></p>
           <div class="article-body" data-scroll>
-            <h2>Invited speakers</h2>
+            <h2>Keynotes</h2>
 
             <div class="people-block">
               <ul class="speaker-list">
@@ -286,7 +249,143 @@
         </div>
       </section>
 
-      <section class="submission" id="submit">
+      <section class="page-section" id="panelists">
+        <div class="article-layout shell">
+          <p class="section-index"><span>03</span></p>
+          <div class="article-body" data-scroll>
+            <h2>Panelists</h2>
+            <ul class="panelist-grid">
+              <li class="person">
+                <span class="avatar" data-initials="DK" data-photo="/people/devvrit-khatri.png" role="img" aria-label="Devvrit Khatri"></span>
+                <span class="person-name">Devvrit Khatri</span>
+                <span class="person-aff">Mirendil · UT Austin</span>
+              </li>
+              <li class="person">
+                <span class="avatar" data-initials="SM" data-photo="/people/sewon-min.jpg" role="img" aria-label="Sewon Min"></span>
+                <span class="person-name">Sewon Min</span>
+                <span class="person-aff">UC Berkeley · Allen Institute for AI</span>
+              </li>
+              <li class="person">
+                <span class="avatar" data-initials="SY" data-photo="/people/sherry-yang.jpg" role="img" aria-label="Sherry Yang"></span>
+                <span class="person-name">Sherry Yang</span>
+                <span class="person-aff">NYU Courant · Google DeepMind</span>
+              </li>
+              <li class="person">
+                <span class="avatar" data-initials="MR" data-photo="/people/marian-andrei-rizoiu.png" role="img" aria-label="Marian-Andrei Rizoiu"></span>
+                <span class="person-name">Marian-Andrei Rizoiu</span>
+                <span class="person-aff">University of Technology Sydney</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="page-section" id="about">
+        <div class="article-layout shell">
+          <p class="section-index"><span>04</span></p>
+          <div class="article-body" data-scroll>
+            <h2>Do conferences exist for science, or for scientists?</h2>
+            <div class="prose">
+              <p>The research process comprises the formulation of a hypothesis, the design of an experiment, and the judgment of a result. The implicit assumption that this process is a fundamentally human act is suddenly being challenged by autonomous research.</p>
+              <p>Given the development of agent harnesses that can pursue long-horizon tasks, we believe it is time for the community to formally recognize and plan for the inevitability of impactful autonomous research.</p>
+              <p>Our goal is to make autonomous research meaningful in a way that strengthens the ML community without undermining the role of human researchers. The workshop brings this structural change into the open and anchors autonomous research in human judgment and participation. Each accepted paper is presented in person by an author. A qualified non-author serves as its discussant, responding to the work and helping lead discussion with the audience. This format grounds autonomous research in the human work of communicating, scrutinizing, and building shared scientific understanding.</p>
+            </div>
+            <blockquote>
+              <p>Just as Pandora&rsquo;s Box cannot be closed, the effect of frontier models on researchers now and in the future cannot be undone.</p>
+              <p>However, just as Hope was discovered at the bottom of the box, we believe the normalization of autonomous research will foster an environment where scientists can engage in open, constructive dialogue about AI-generated science.</p>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <section class="page-section" id="call" hidden>
+        <div class="article-layout shell">
+          <p class="section-index"><span>05</span></p>
+          <div class="article-body" data-scroll>
+            <h2>Paper format and submission</h2>
+            <div class="eligibility">
+              <h3>Eligibility</h3>
+              <p>We invite machine learning research in which an autonomous agent either conducted the research end-to-end or made a decisive contribution to the paper&rsquo;s primary result. The paper must state the qualifying result in its abstract. Without the agent&rsquo;s contribution, the qualifying result could not have been established, or the paper&rsquo;s main conclusions would be materially different.</p>
+              <p>Every submission must include both a qualifying ML research result and a detailed account of the autonomous system that produced it. Neither component is sufficient on its own. Autonomous research in other scientific domains is outside the workshop&rsquo;s scope.</p>
+            </div>
+
+            <div class="paper-intro">
+              <h3>Required paper structure</h3>
+              <p>Your paper must have three clearly labelled parts. Parts 1 and 2 each have a four-page maximum; Part 3 has a one-page maximum. Prepare your submission using the <a href="https://www.overleaf.com/read/bbxvpfghmbvb#365857" target="_blank" rel="noopener">Overleaf template</a>.</p>
+            </div>
+            <ol class="paper-parts">
+              <li>
+                <span>Part 1 · 4 pages</span>
+                <h3>Auto research result</h3>
+                <p>Present the machine learning research itself: the hypothesis, method, evidence, and primary result generated or developed by the agent.</p>
+              </li>
+              <li>
+                <span>Part 2 · 4 pages</span>
+                <h3>System design</h3>
+                <p>Describe the agent, harness, tools, research loop, etc. Provide commentary on the significance of the main result.</p>
+              </li>
+              <li>
+                <span>Part 3 · 1 page</span>
+                <h3>Reflections</h3>
+                <p>Given autonomous research is a brand, we invite broader reflections on how the field should adapt. We believe <i>this</i> workshop is only a start and hope to facilitate discussion based on these reflections in the Town Hall.</p>
+              </li>
+            </ol>
+
+            <div class="disclosure">
+              <p class="eyebrow">Disclosure policy</p>
+              <p><strong>Authorship remains exclusively human.</strong> Authors curate the work, verify its claims, disclose agent involvement, and remain responsible for the final submission.</p>
+              <p>Because this workshop&rsquo;s premise is that an autonomous agent may drive research, <strong>we expect much of Part 1 to be generated and written by the agent</strong> (including writing, figures, etc.). However, in keeping with wider <a href="https://neurips.cc/Conferences/2026/MainTrackHandbook#:~:text=Author%20Use%20of%20Agents%20and%20Large%20Language%20Models%20%28LLMs%29">NeurIPS policy</a>, authors are ultimately responsible for the entire content of the paper, including all text, figures, and references.</p>
+              <p>To ensure that authors remain in compliance with <a href="https://neurips.cc/Conferences/2026/MainTrackHandbook#:~:text=Author%20Use%20of%20Agents%20and%20Large%20Language%20Models%20%28LLMs%29">NeurIPS policy</a>, Part 2 of the submission will be an extended meta-analysis and discussion of the role and design of the agent in the research process. <strong>We expect Part 2 to be human-written</strong>; this will include details on the agent, prompts, harness, tools, research loop, human interventions, and verification.</p>
+              <p>Authors are responsible for ensuring that all content is correct and original and for verifying tool outputs&mdash;including guarding against hallucinated results, figures, or citations. Scientific integrity rests with the human authors.</p>
+              <p class="disclosure-note">Final, exact disclosure instructions will ship with the submission portal; the above is provisional and consistent with the <a href="https://neurips.cc/Conferences/2026/MainTrackHandbook#:~:text=Author%20Use%20of%20Agents%20and%20Large%20Language%20Models%20%28LLMs%29">NeurIPS policy on the use of agents and large language models</a>.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="page-section" id="format">
+        <div class="article-layout shell">
+          <p class="section-index"><span>05</span></p>
+          <div class="article-body" data-scroll>
+            <h2>Discussant format</h2>
+            <p class="lead">A discussant is a non-author who prepares an independent reading of an accepted paper, responds to the author&rsquo;s summary, and helps lead the ensuing discussion with the audience. <em>The model is common in the social sciences, but remains unfamiliar in machine learning.</em></p>
+            <div class="prose">
+              <p>Traditionally, accepted conference papers are presented by their authors, while reviewers disappear into the background. For autonomous research, we propose that the allocation of attention be reversed. If autonomous systems can produce candidate papers at scale, the scarce human contribution becomes the ability to evaluate AI-generated claims.</p>
+              <p>The discussant is not a co-author and does not replace the author. They bring an independent, informed perspective to the work: why its primary result deserves attention, which evidence is most persuasive, what limitations remain, and what the community should discuss next.</p>
+            </div>
+
+            <figure class="format-study">
+              <div class="format-study-frame">
+                <canvas id="discussant-study" role="img" aria-label="A human author puts a paper forward to three anonymous reviewers. One accepting reviewer becomes the discussant and illuminates the work. The paper remains central while dialogue streams connect the author, discussant, and audience."></canvas>
+              </div>
+              <figcaption class="format-study-caption">
+                <span>From blind review to public dialogue</span>
+                <span class="format-study-controls">
+                  <button type="button" data-action="toggle" aria-pressed="false">Pause</button>
+                  <button type="button" data-action="replay">Replay</button>
+                </span>
+              </figcaption>
+            </figure>
+
+            <ol class="stages" aria-label="The four stages of the discussant process">
+              <li><span>01 · Review</span><h3>Blind decision-making</h3><p>Submissions remain blind and reviewers anonymous. Reviewers assess the work independently under the NeurIPS conflict-of-interest policy.</p></li>
+              <li><span>02 · Selection</span><h3>An attending discussant</h3><p>We first invite an accepting reviewer who plans to attend in person. If none is available, the organizers appoint a qualified discussant from the workshop&rsquo;s in-person attendees.</p></li>
+              <li><span>03 · Preparation</span><h3>An independent reading</h3><p>The discussant prepares an account of the contribution, strongest evidence, unresolved limitations, and questions for the author.</p></li>
+              <li><span>04 · Workshop</span><h3>Summary, response, dialogue</h3><p>An attending author briefly presents the work. The discussant responds, opening a dialogue with the author and audience.</p></li>
+            </ol>
+
+            <details class="expander">
+              <summary>Full review and attribution policy</summary>
+              <div class="details-copy">
+                <p>Each submission must designate <strong>min(3, number of authors)</strong> authors who agree to review other workshop submissions. Program chairs will ensure that every submission receives at least three independent reviews, supplementing the reviewer pool when necessary.</p>
+                <p>Blind decision-making remains separate from open post-acceptance discussion. After acceptance, accepted papers will be published with their reviews and reviewers. We will first invite an accepting reviewer who expects to attend in person to serve as discussant. If none is available, the organizers will appoint a qualified discussant from the workshop&rsquo;s in-person attendees. The discussant will be identified and credited for their contribution to the session.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="submission" id="submit" hidden>
         <div class="article-layout shell">
             <p class="section-index">Submission</p>
           <div class="article-body" data-scroll>
@@ -300,6 +399,23 @@
             <p class="scope-note"><strong>Submission limit.</strong> An individual who is listed as first author on one submission may not appear as an author on any other workshop submission.</p>
             <p class="scope-note"><strong>Reviewing commitment.</strong> Each submission must designate <strong>min(3, number of authors)</strong> authors who agree to review other workshop submissions. A single-author paper supplies one reviewer, a two-author paper supplies two, and a paper with three or more authors supplies three.</p>
             <p class="scope-note"><strong>In-person participation.</strong> All paper presentations and discussant sessions will take place in person. Accepted papers should be represented in Sydney by at least one author, who will briefly present the work and participate in the author&ndash;discussant session.</p>
+            <details class="expander">
+              <summary>Submission dates</summary>
+                <div class="date-list">
+                  <p><time datetime="2026-07-15">July 15</time><span>Call for papers</span></p>
+                  <p class="deadline-extended">
+                    <span class="deadline-dates"><del><time datetime="2026-08-22">August 22</time></del><time datetime="2026-08-29">August 29</time></span>
+                    <span class="deadline-label">Abstract deadline <small>Extended</small></span>
+                  </p>
+                  <p class="deadline-extended">
+                    <span class="deadline-dates"><del><time datetime="2026-08-29">August 29</time></del><time datetime="2026-09-05">September 5</time></span>
+                    <span class="deadline-label">Final submission <small>Extended</small></span>
+                  </p>
+                  <p><time datetime="2026-09-29">September 29</time><span>Decisions</span></p>
+                  <p><time datetime="2026-10-06">October 6</time><span>Discussant notification</span></p>
+                  <p><time datetime="2026-11-13">November 13</time><span>Camera-ready</span></p>
+                </div>
+            </details>
             <details class="expander faq">
               <summary>Common questions</summary>
               <div class="faq-list">
@@ -347,7 +463,7 @@
           <div class="article-body" data-scroll>
             <p class="eyebrow">Get in touch</p>
             <h2>Questions?</h2>
-            <p class="lead">Reach the organizers with questions about the workshop, submissions, or the discussant format.</p>
+            <p class="lead">Reach the organizers with questions about the workshop, program, or participation.</p>
             <a class="mailto-primary" href="mailto:info@automlr.com?subject=A%2FML%20Workshop%20enquiry">info@automlr.com <span aria-hidden="true">&#8594;</span></a>
           </div>
         </div>
@@ -357,7 +473,7 @@
     <footer class="site-footer">
       <div class="footer-main shell">
         <p>Make autonomous research visible.<br>Keep human judgment central.</p>
-        <div><a href="/papers/">Accepted papers</a><a href="#call">Call for papers</a><a href="#format">Format</a><a href="#people">People</a><a href="#contact">Contact</a></div>
+        <div><a href="/papers/">Accepted papers</a><a href="#format">Discussant format</a><a href="#practical">Schedule</a><a href="#people">Keynotes</a><a href="#panelists">Panelists</a><a href="#contact">Contact</a><a href="https://neurips.cc/virtual/2026/loc/sydney/workshop/137509" target="_blank" rel="noopener">Official NeurIPS page &nearr;</a></div>
       </div>
       <div class="footer-meta shell"><span>Workshop for Autonomous Machine Learning Research · NeurIPS 2026</span></div>
     </footer>
